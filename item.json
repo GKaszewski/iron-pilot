@@ -1,0 +1,11 @@
+﻿{
+  "Title": "Iron pilot",
+  "Description": "No G blackouts or G deaths, optionally an unbreakable or invincible aircraft. All toggleable.",
+  "PreviewImageUrl": "https://vtolvr-mods.com/static/img/Logo.png",
+  "MetaData": {
+    "DllName": "IronPilot.dll",
+    "AllowLoadOnStart": true,
+    "ShowOnMainList": true,
+    "DllHash": ""
+  }
+}
